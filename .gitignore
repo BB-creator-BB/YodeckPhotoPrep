@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
